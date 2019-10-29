@@ -36,3 +36,9 @@ USB type A/C - Micro B cable
 あなたのPCに合った物をお使い下さい。
 ### 4. PC/Mac installed Lightroom and MIDI2LR
 MIDI events are sent by LrE-6,converted into Lightroom edits/adjustments by MIDI2LR.
+## Links
+### STM32CubeIDE
+[https://www.st.com/en/development-tools/stm32cubeide.html](https://www.st.com/en/development-tools/stm32cubeide.html)
+### USB Device Class Definition for MIDI Devices
+[https://usb.org/sites/default/files/midi10.pdf](https://usb.org/sites/default/files/midi10.pdf)
+
