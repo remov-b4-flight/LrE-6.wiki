@@ -1,0 +1,1 @@
+Lightroom is Registerd Trademark of Adobe Corp.
