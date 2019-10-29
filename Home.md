@@ -12,14 +12,13 @@ LrLite has 10 buttons and 6 rotator dial, once LrLite connects to PC/Mac, then p
 ## How to define keys?
 At This moment, Keyboard definitions are in program source code. 
 In future releases, definitions are set by PC/Mac.
-Key define can set with Shift/Ctrl/Alt/(Windows/Apple) key combinations ,useful for key combination.
 
 ## How to build?
 LrLite has made from 2 elements.
 ### 1. Print Circuit Board(PCB)
 LrE-6 is embedded hardware project, that needs Micro-controller on board.
 Repository contains PCB board gerber files and panel dimensions, 
-You can order PCB/Acril on manufacturing service(such as elecrow/seeed fusion etc.), using this gerber files and schematics
+You can order PCB/Acril panel on manufacturing service(such as elecrow/seeed fusion etc.), using this gerber files and schematics
 And solder other electric components. 
 Bills of Materials on same folder with Gerber.
 ### 2. Microcontroller firmware.
@@ -34,3 +33,4 @@ LrE-6 uses ST micro [STM32CubeIDE](http://www.openstm32.org/)
 Download and install.
 ### 3. Micro-B USB cable
 USB type A/C - Micro B cable
+### 4. PC that installed Lightroom and MIDI2LR
