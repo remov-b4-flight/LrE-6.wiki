@@ -29,10 +29,10 @@ Firmware works on STM32 micro-controller, Watching whether buttons/dials are pus
 Used for programming STM32 chip.(key definitions also)
 It's enough with chap ST-V2 clone.
 ### 2. PC/Mac (development platform)
-LrE-6 uses ST micro [STM32CubeIDE](http://www.openstm32.org/)
+LrE-6 uses ST micro [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html)
 Download and install. Of course Usable with PC/Mac running Lightroom.
 ### 3. Micro-B USB cable
 USB type A/C - Micro B cable
 あなたのPCに合った物をお使い下さい。
-### 4. PC that installed Lightroom and MIDI2LR
-LrE-6が送ったMIDIイベントはMIDI2LRがLighroomの操作や調整に変換して画像に反映されます。
+### 4. PC/Mac installed Lightroom and MIDI2LR
+MIDI events are sent by LrE-6,converted into Lightroom edits/adjustments by MIDI2LR.
