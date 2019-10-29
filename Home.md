@@ -4,14 +4,14 @@ Welcome to the LrE-6 wiki!
 LrE-6 is USB MIDI controller associated with Adobe Lightroom & MIDI2LR.
 ![LrE-6 photo](https://github.com/jenoki/LrE-6/blob/master/LrE-6_photo.png)
 ## How this work?
-LrLite has 10 buttons and 6 rotator dial, once LrE-6 connects to PC/Mac, then push button / rotate dial, LrE-6は操作したボタンに応じたMIDIイベントをPC/Macに送ります。
+LrE-6はLightroomとMIDI2LRと一緒に使用してRAW画像の現像と調整を行う為に設計されたMIDIコントローラです。LrE-6 has 10 buttons and 6 rotator dial, once LrE-6 connects to PC/Mac, then push button / rotate dial, LrE-6は操作したボタンやダイヤルに応じたMIDIイベントをPC/Macに送ります。
 
 ## How to define keys?
 At This moment, Keyboard definitions are in program source code. 
 In future releases, definitions are set by PC/Mac.(でもたぶんやらない)
 
 ## How to build?
-LrLite has made from 2 elements.
+LrE-6 has made from 2 elements.
 ### 1. Print Circuit Board(PCB)
 LrE-6 is embedded hardware project, that needs Micro-controller on board.
 Repository contains PCB board gerber files and panel dimensions, 
