@@ -9,6 +9,7 @@ LrE-6はLightroomとMIDI2LRと一緒に使用してRAW画像の現像と調整�
 
 ## How to define keys?
 At This moment, Keyboard definitions are in program source code. 
+Details are described on “keycode.c”
 In future releases, definitions are set by PC/Mac.(でもたぶんやらない)
 
 ## How to build?
@@ -20,7 +21,7 @@ You can order PCB/Acril panel on manufacturing service(such as elecrow/seeed fus
 And solder other electric components. 
 Bills of Materials on same folder with Gerber.
 ### 2. Microcontroller firmware.
-Firmware works on micro-controller, Watching whether buttons are pushed , Sending MIDI events to PC/Mac via USB...blah,blah,blah.
+Firmware works on micro-controller, Watching whether buttons dials are pushed and moved, Sending MIDI events to PC/Mac via USB...
 
 ## What Equipments is needed?
 ### 1. ST micro 'ST-Link/V2' programmer debugger.
@@ -28,7 +29,7 @@ Used for programming STM32 chip.(key definitions also)
 It's enough with chap ST-V2 clone.
 ### 2. PC/Mac (development platform)
 LrE-6 uses ST micro [STM32CubeIDE](http://www.openstm32.org/)
-Download and install.
+Download and install. もちろんLightroomが動いているマシンでもOKです。
 ### 3. Micro-B USB cable
 USB type A/C - Micro B cable
 あなたのPCに合った物をお使い下さい。
