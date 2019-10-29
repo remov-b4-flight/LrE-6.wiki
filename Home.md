@@ -1,4 +1,5 @@
 Welcome to the LrE-6 wiki!
+(sorry partly in japanese.)
 
 ## What’s this?
 LrE-6 is USB MIDI controller associated with Adobe Lightroom & MIDI2LR.
@@ -30,5 +31,6 @@ LrE-6 uses ST micro [STM32CubeIDE](http://www.openstm32.org/)
 Download and install.
 ### 3. Micro-B USB cable
 USB type A/C - Micro B cable
+あなたのPCに合った物をお使い下さい。
 ### 4. PC that installed Lightroom and MIDI2LR
 LrE-6が送ったMIDIイベントはMIDI2LRがLighroomの操作や調整に変換して画像に反映されます。
