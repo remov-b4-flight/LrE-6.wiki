@@ -37,11 +37,17 @@ USB type A/C - Micro B cable
 ### 4. PC/Mac installed Lightroom and MIDI2LR
 MIDI events are sent by LrE-6,converted into Lightroom edits/adjustments by MIDI2LR.
 ## Building firmware from source
-ファームウェアには２つのモードがあります。MIDIモードとHIDモードです、
+ファームウェアには２つのビルドモードがあります。MIDIモードとHIDモードです、
 MIDIモードはMIDIコントローラーとして動きます。HIDモードではUSBキーボードとして動きます。
 二つのモードはビルド時に決定します。動作中には変えられません。
-ビルド時にシンボル MIDIが定義されているとMIDIモードでビルドされます。
-シンボル MIDIが定義されてない状態ではHIDモードでビルドされます。
+ビルド時にシンボル MIDI が定義されているとMIDIモードでビルドされます。
+シンボル MIDI が定義されてない状態ではHIDモードでビルドされます。
+##About BOM
+Almost of parts in BOM can buy at [AliExpress](https://aliexpress.com) .
+But LCD character module ‘AQM0802A-FLW-GBW’ is hard to obtain outside of Japan.
+Japan most famous electronic pats retailer “秋月電子” [AkizukiDenshi](http://akizukidenshi.com/catalog/g/gP-09422/) sells in japan, But Not found in foreign online shops.
+もし、これが入手できないようなら、未実装でもMIDIコントローラ/HIDキーボードとしての動作には支障はないです。
+
 ## Links
 ### STM32CubeIDE
 [https://www.st.com/en/development-tools/stm32cubeide.html](https://www.st.com/en/development-tools/stm32cubeide.html)
