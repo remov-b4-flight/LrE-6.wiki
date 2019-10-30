@@ -36,6 +36,12 @@ USB type A/C - Micro B cable
 あなたのPCに合った物をお使い下さい。
 ### 4. PC/Mac installed Lightroom and MIDI2LR
 MIDI events are sent by LrE-6,converted into Lightroom edits/adjustments by MIDI2LR.
+## Building firmware from source
+ファームウェアには２つのモードがあります。MIDIモードとHIDモードです、
+MIDIモードはMIDIコントローラーとして動きます。HIDモードではUSBキーボードとして動きます。
+二つのモードはビルド時に決定します。動作中には変えられません。
+ビルド時にシンボル MIDIが定義されているとMIDIモードでビルドされます。
+シンボル MIDIが定義されてない状態ではHIDモードでビルドされます。
 ## Links
 ### STM32CubeIDE
 [https://www.st.com/en/development-tools/stm32cubeide.html](https://www.st.com/en/development-tools/stm32cubeide.html)
