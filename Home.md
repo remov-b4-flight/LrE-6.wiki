@@ -44,10 +44,11 @@ MIDIモードはMIDIコントローラーとして動きます。HIDモードで
 シンボル MIDI が定義されてない状態ではHIDモードでビルドされます。
 ## About BOM
 Almost of parts in BOM can buy at [AliExpress](https://aliexpress.com) .
-But LCD character module ‘AQM0802A-FLW-GBW’ is hard to obtain outside of Japan.
-Japan most famous electronic pats retailer “秋月電子” [AkizukiDenshi](http://akizukidenshi.com/catalog/g/gP-09422/) sells in japan, 
+But LCD character module ‘AQM0802A-FLW-GBW’ is hard to obtain outside of Japan.  
+Japan most famous electronic pats retailer “秋月電子” [AkizukiDenshi](http://akizukidenshi.com/catalog/g/gP-09422/) sells in japan,  
 But Not found compatible item in foreign online shops.
-もし、これが入手できないようなら、未実装でもMIDIコントローラ/HIDキーボードとしての動作には支障はないです。
+もし、これが入手できないようなら、未実装でもMIDIコントローラ/HIDキーボードとしての動作には支障はないです。  
+基板上にはESP-WROOM-02Dのパターンがありますが、現在ファームウェアでは何も操作してません。(将来的に大きな液晶付けたくなったら外します。)
 
 ## Links
 ### STM32CubeIDE
