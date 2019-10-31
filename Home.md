@@ -11,14 +11,15 @@ LrE-6 sends MIDI event assigned with buttons/dials.
 
 ## How to define function assignments?
 At This moment, MIDI channel definitions are in program source code. 
-Details are described on “key_code.c”.
-In future releases, definitions are set by PC/Mac.(でもたぶんやらない)
+Details are described on “key_code.c”.  
+In future releases, definitions are set by PC/Mac.  
+(でもたぶんやらない)
 
 ## How to build?
-LrE-6 has made from 2 elements.
+LrE-6 has made from 2 elements.  
 ### 1. Print Circuit Board(PCB)
-LrE-6 is embedded hardware project, that needs STM32 Micro-controller on board.
-Repository contains PCB board gerber files and panel dimensions, 
+LrE-6 is embedded hardware project, that needs STM32 Micro-controller on board.  
+Repository contains PCB board gerber files and panel dimensions,   
 You can order PCB/Acril panel on manufacturing service(such as elecrow/seeed fusion etc.), using this gerber files and schematics
 And solder other electric components. 
 Bills of Materials is placed on same folder with Gerber.
@@ -42,12 +43,12 @@ MIDI events are sent by LrE-6,converted into Lightroom edits/adjustments by MIDI
 ファームウェアには２つのビルドモードがあります。MIDIモードとHIDモードです、
 MIDIモードはMIDIコントローラーとして動きます。HIDモードではUSBキーボードとして動きます。  
 二つのモードはビルド時に決定します。動作中には変えられません。
-ビルド時にシンボル MIDI が定義されているとMIDIモードでビルドされます。
+ビルド時にシンボル MIDI が定義されているとMIDIモードでビルドされます。  
 シンボル MIDI が定義されてない状態ではHIDモードでビルドされます。
 ## About BOM
 Almost of parts in BOM can buy at [AliExpress](https://aliexpress.com) .
 But LCD character module ‘AQM0802A-FLW-GBW’ is hard to obtain outside of Japan.  
-Japan most famous electronic pats retailer “秋月電子” [AkizukiDenshi](http://akizukidenshi.com/catalog/g/gP-09422/) sells in japan,  
+Japan most famous electronic pats retailer “秋月電子” [AkizukiDenshi](http://akizukidenshi.com/catalog/g/gP-09422/) sells in Japan,  
 But Not found compatible item in foreign online shops.  
 もし、これが入手できないようなら、未実装でもMIDIコントローラ/HIDキーボードとしての動作には支障はないです。  
 基板上にはESP-WROOM-02Dのパターンがありますが、現在ファームウェアでは何も操作してません。(将来的に大きな液晶付けたくなったら外します。)  
