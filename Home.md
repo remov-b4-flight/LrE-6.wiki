@@ -59,5 +59,5 @@ But Not found compatible item in foreign online shops.
 ### USB Device Class Definition for MIDI Devices
 [https://usb.org/sites/default/files/midi10.pdf](https://usb.org/sites/default/files/midi10.pdf)
 ## Special Thanks
-5ちゃんねる Lighroomスレのみなさん
+5ちゃんねる デジカメ板 Lighroomスレのみなさん
 
