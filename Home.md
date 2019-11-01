@@ -40,26 +40,28 @@ USB type A/C - Micro B cable
 ### 4. PC/Mac installed Lightroom and MIDI2LR
 MIDI events are sent by LrE-6,converted into Lightroom edits/adjustments by MIDI2LR.
 ## Building firmware from source
-ファームウェアには２つのビルドモードがあります。MIDIモードとHIDモードです、
+Firmware has two build mode, MIDI and HID. 
 MIDIモードはMIDIコントローラーとして動きます。HIDモードではUSBキーボードとして動きます。  
 二つのモードはビルド時に決定します。動作中には変えられません。
 ビルド時にシンボル MIDI が定義されているとMIDIモードでビルドされます。  
 シンボル MIDI が定義されてない状態ではHIDモードでビルドされます。
+ただしHIDのモードはいつコンパイルできなくなるかわかりません。
+
 ## About BOM
 Almost of parts in BOM can buy at [AliExpress](https://aliexpress.com) .
 But LCD character module ‘AQM0802A-FLW-GBW’ is hard to obtain outside of Japan.  
 Japan most famous electronic pats retailer “秋月電子” [AkizukiDenshi](http://akizukidenshi.com/catalog/g/gP-09422/) sells in Japan,  
 But Not found compatible item in foreign online shops.  
 もし、これが入手できないようなら、未実装でもMIDIコントローラ/HIDキーボードとしての動作には支障はないです。  
-基板上にはESP-WROOM-02Dのパターンがありますが、現在ファームウェアでは何も操作してません。(将来的に大きな液晶付けたくなったら外します。)  
+On board, There's "ESP-WROOM-02D" footprint, but nothing controlled from firmware.(For future board, footprint is removed If I wish to use larger LCD)  
 ## Licence
-いろんなところからの寄せ集めなのでライセンスが複数あります。
-### CureMIDIから貰ったソース
+There's several Licences so many sources comes from.
+### Given and modified from CureMIDI [CureMIDI](https://github.com/keshikan/CureMIDI)
 CC BY
-### ST Micro CubeIDEが出力したソース
-BSD三項ライセンス
+### Generated From ST Micro "STM32CubeIDE"
+BSD 3 clause Licence
 ###
-その他 私が書いたもの
+Others, I wrote
 GPLv3
 
 ## Links
