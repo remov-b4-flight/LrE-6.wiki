@@ -52,6 +52,15 @@ Japan most famous electronic pats retailer “秋月電子” [AkizukiDenshi](ht
 But Not found compatible item in foreign online shops.  
 もし、これが入手できないようなら、未実装でもMIDIコントローラ/HIDキーボードとしての動作には支障はないです。  
 基板上にはESP-WROOM-02Dのパターンがありますが、現在ファームウェアでは何も操作してません。(将来的に大きな液晶付けたくなったら外します。)  
+## Licence
+いろんなところからの寄せ集めなのでライセンスが複数あります。
+### CureMIDIから貰ったソース
+CC BY
+### ST Micro CubeIDEが出力したソース
+BSD三項ライセンス
+###
+その他 私が書いたもの
+GPLv3
 
 ## Links
 ### STM32CubeIDE
