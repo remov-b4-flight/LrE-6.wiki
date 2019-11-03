@@ -45,11 +45,10 @@ MIDIモードはMIDIコントローラーとして動きます。HIDモードで
 二つのモードはビルド時に決定します。動作中には変えられません。
 ビルド時にシンボル MIDI が定義されているとMIDIモードでビルドされます。  
 シンボル MIDI が定義されてない状態ではHIDモードでビルドされます。  
-ただしHIDのモードはいつコンパイルできなくなるかわかりません。
 
 ## About BOM
 Almost of parts in BOM can buy at [AliExpress](https://aliexpress.com)  
-But LCD character module ‘AQM0802A-FLW-GBW’ is hard to obtain outside of Japan.  
+But LCD character module ‘AQM0802A-FLW-GBW’ (Zettler china’s product)is hard to obtain outside of Japan.  
 Japan most famous electronic pats retailer “秋月電子” [AkizukiDenshi](http://akizukidenshi.com/catalog/g/gP-09422/) sells in Japan,  
 But Not found compatible item in foreign online shops.  
 もし、これが入手できないようなら、未実装でもMIDIコントローラ/HIDキーボードとしての動作には支障はないです。  
