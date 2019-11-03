@@ -8,7 +8,7 @@ LrE-6 is USB MIDI controller associated with Adobe Lightroom & [MIDI2LR](https:/
 LrE-6 act as MIDI controller in Lightroom system. 
 LrE-6 has 10 buttons and 6 rotator dial, Once LrE-6 connects to PC/Mac, Then push button / rotate dial, 
 LrE-6 sends MIDI event assigned with buttons/dials.
-
+このプロジェクトは組み込みシステムという性格上、個々の使用ソフトウェアについては使い方を習得している物として説明しません。
 ## How to define function assignments?
 At This moment, MIDI channel definitions are in program source code. 
 Details are described on “key_code.c”.  
