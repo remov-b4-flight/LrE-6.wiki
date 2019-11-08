@@ -51,7 +51,7 @@ Almost of parts in BOM can buy at [AliExpress](https://aliexpress.com)
 But LCD character module ‘AQM0802A-FLW-GBW’ (Zettler china’s product)is hard to obtain outside of Japan.  
 Japan most famous electronic pats retailer “秋月電子” [AkizukiDenshi](http://akizukidenshi.com/catalog/g/gP-09422/) sells in Japan,  
 But Not found compatible item in foreign online shops.  
-もし、これが入手できないようなら、未実装でもMIDIコントローラ/HIDキーボードとしての動作には支障はないです。  
+If you cannot obtain the parts,Leave it as ‘unmourned’. There’s no problem with works as MIDI controller/keyboard.
 On board, There's "ESP-WROOM-02D" footprint, but nothing controlled from firmware.(For future board, footprint is removed If I wish to use larger LCD)  
 ## Licence
 There's several Licences so many sources comes from.
@@ -59,8 +59,7 @@ There's several Licences so many sources comes from.
 CC BY
 ### Generated From ST Micro "STM32CubeIDE"
 BSD 3 clause Licence
-###
-Others, I wrote
+### Others, I wrote
 GPLv3
 
 ## Links
