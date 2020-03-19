@@ -47,12 +47,13 @@ MIDI builds act as MIDI controller. HID builds works as USB HID keyboard.
 シンボル MIDI が定義されてない状態ではHIDモードでビルドされます。  
 
 ## About BOM
-Almost of parts in BOM can buy at [AliExpress](https://aliexpress.com)  
+Almost of parts in BOM can buy at [AliExpress](https://aliexpress.com) 
 But LCD character module ‘AQM0802A-FLW-GBW’ (Zettler china’s product)is hard to obtain outside of Japan.  
 Japan most famous electronic pats retailer “秋月電子” [AkizukiDenshi](http://akizukidenshi.com/catalog/g/gP-09422/) sells in Japan,  
 But Not found compatible item in foreign online shops.  
 If you cannot obtain the parts,Leave it as ‘unmourned’. There’s no problem with works as MIDI controller/keyboard.
-On board, There's "ESP-WROOM-02D" footprint, but nothing controlled from firmware.(For future board, footprint is removed If I wish to use larger LCD)  
+On board, There's "ESP-WROOM-02D" footprint, but nothing controlled from firmware.
+From named ‘F2.2’ board,That able to use generally sold in Aliexpress 0.91 inch OLED SSD1306 module.
 ## Licence
 There's several Licences so many sources comes from.
 ### Given and modified from [CureMIDI](https://github.com/keshikan/CureMIDI)
