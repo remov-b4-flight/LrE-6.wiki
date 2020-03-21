@@ -36,15 +36,16 @@ Download and install.
 Of course Usable with PC/Mac running Lightroom.
 ### 3. Micro-B USB cable
 USB type A/C - Micro B cable  
-あなたのPCに合った物をお使い下さい。
+Please use fit on your PC/Mac.
 ### 4. PC/Mac installed Lightroom and MIDI2LR
 MIDI events are sent by LrE-6,converted into Lightroom edits/adjustments by MIDI2LR.
 ## Building firmware from source
 Firmware has two build mode, MIDI and HID.   
 MIDI builds act as MIDI controller. HID builds works as USB HID keyboard.  
-二つのモードはビルド時に決定します。動作中には変えられません。  
-ビルド時にシンボル MIDI が定義されているとMIDIモードでビルドされます。  
-シンボル MIDI が定義されてない状態ではHIDモードでビルドされます。  
+Two modes are determined on build.
+It can’t change on operation.
+On build, If symbol MIDI value is 1, built binary as MIDI mode.
+If MIDI symbol value is 0 or not defined, built as HID mode.
 
 ## About BOM
 Almost of parts in BOM can buy at [AliExpress](https://aliexpress.com) 
@@ -53,7 +54,7 @@ Japan most famous electronic pats retailer “秋月電子” [AkizukiDenshi](ht
 But Not found compatible item in foreign online shops.  
 If you cannot obtain the parts,Leave it as ‘unmourned’. There’s no problem with works as MIDI controller/keyboard.
 On board, There's "ESP-WROOM-02D" footprint, but nothing controlled from firmware.
-From named ‘F2.2’ board,That able to use generally sold in Aliexpress 0.91 inch OLED SSD1306 module.
+From revision named ‘F2.2’ board,That able to use generally sold in Aliexpress 0.91 inch OLED SSD1306 128x32 module.
 ## Licence
 There's several Licences so many sources comes from.
 ### Given and modified from [CureMIDI](https://github.com/keshikan/CureMIDI)
