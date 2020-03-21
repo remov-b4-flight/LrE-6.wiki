@@ -59,9 +59,8 @@ From revision named ‘F2.2’ board,That able to use generally sold in Aliexpre
 There's several Licences so many sources comes from.
 ### Given and modified from [CureMIDI](https://github.com/keshikan/CureMIDI)
 CC BY
-### Gigen and modified from [stm32-ssd1306]
-(https://github.com/afiskon/stm32-ssd1306)
-CC BY
+### Gigen and modified from [stm32-ssd1306](https://github.com/afiskon/stm32-ssd1306)
+MIT license 
 ### Generated From ST Micro "STM32CubeIDE"
 BSD 3 clause Licence
 ### Others, I wrote
