@@ -2,11 +2,11 @@ Welcome to the LrE-6 wiki!
 (sorry partly in japanese.)
 
 ## What’s this?
-LrE-6 is USB MIDI controller associated with Adobe Lightroom & [MIDI2LR](https://github.com/rsjaffe/MIDI2LR)
+LrE-6 is USB MIDI controller associated with Adobe Lightroom & [MIDI2LR](https://github.com/rsjaffe/MIDI2LR) .  
 ![LrE-6 photo](https://github.com/jenoki/LrE-6/blob/master/LrE-6_photo.png)  
 ## How this work?
 LrE-6 act as MIDI controller in Lightroom system. 
-LrE-6 has 10 buttons and 6 rotator dial, Once LrE-6 connects to PC/Mac, Then push button / rotate dial, 
+LrE-6 has 10 buttons and 6 rotator dial, Once LrE-6 connects to PC/Mac, Then push button / rotate dial,  
 LrE-6 sends MIDI event assigned with buttons/dials.  
 このプロジェクトは組み込みシステムという性格上、個々の開発ソフトウェアについては使い方を習得している物として説明しません。
 ## How to define function assignments?
@@ -20,7 +20,8 @@ LrE-6 has made from 2 elements.
 ### 1. Print Circuit Board(PCB)
 LrE-6 is embedded hardware project, that needs STM32 Micro-controller on board.  
 Repository contains PCB board gerber files and panel dimensions,   
-You can order PCB/Acril panel on manufacturing service(such as elecrow/seeed fusion etc.), using this gerber files and schematics
+You can order PCB/Acril panel on manufacturing service(such as elecrow/seeed fusion etc.).  
+Using this gerber files and schematics
 And solder other electric components. 
 Bills of Materials is placed on same folder with Gerber.
 ### 2. Microcontroller firmware.
@@ -43,23 +44,26 @@ MIDI events are sent by LrE-6,converted into Lightroom edits/adjustments by MIDI
 Firmware has two build mode, MIDI and HID.   
 MIDI builds act as MIDI controller. HID builds works as USB HID keyboard.  
 Two modes are determined on build.
-It can’t change on operation.
+It can’t change on operation.  
 On build, If symbol MIDI value is 1, built binary as MIDI mode.
 If MIDI symbol value is 0 or not defined, built as HID mode.
 
 ## About BOM
-Almost of parts in BOM can buy at [AliExpress](https://aliexpress.com) 
+Almost of parts in BOM can buy at [AliExpress](https://aliexpress.com) .  
+From revision named ‘F2.2’ board,That able to use generally sold in Aliexpress 0.91 inch OLED SSD1306 128x32 module.  
+(Please be careful to choose module not mounted on PCB board like this... ![SSD1306 OLED 0.91in.](https://www.wandisplay.com/upfile/product/Small-OLED-0.91-Inch-128x32-OLED-Screen-Display(KWH0091UX01).jpg))
+### Until F2.2 boards.
 But LCD character module ‘AQM0802A-FLW-GBW’ (Zettler china’s product)is hard to obtain outside of Japan.  
 Japan most famous electronic pats retailer “秋月電子” [AkizukiDenshi](http://akizukidenshi.com/catalog/g/gP-09422/) sells in Japan,  
 But Not found compatible item in foreign online shops.  
-If you cannot obtain the parts,Leave it as ‘unmourned’. There’s no problem with works as MIDI controller/keyboard.
+If you cannot obtain the parts,Leave it as ‘unmourned’.  
+There’s no problem with works as MIDI controller/keyboard.
 On board, There's "ESP-WROOM-02D" footprint, but nothing controlled from firmware.
-From revision named ‘F2.2’ board,That able to use generally sold in Aliexpress 0.91 inch OLED SSD1306 128x32 module.
 ## Licence
 There's several Licences so many sources comes from.
 ### Given and modified from [CureMIDI](https://github.com/keshikan/CureMIDI)
 CC BY
-### Gigen and modified from [stm32-ssd1306](https://github.com/afiskon/stm32-ssd1306)
+### Given and modified from [stm32-ssd1306](https://github.com/afiskon/stm32-ssd1306)
 MIT license 
 ### Generated From ST Micro "STM32CubeIDE"
 BSD 3 clause Licence
@@ -73,4 +77,3 @@ GPLv3
 [https://usb.org/sites/default/files/midi10.pdf](https://usb.org/sites/default/files/midi10.pdf)
 ## Special Thanks
 5ちゃんねる デジカメ板 Lighroomスレのみなさん
-
