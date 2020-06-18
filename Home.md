@@ -51,7 +51,7 @@ If MIDI symbol value is 0 or not defined, built as HID mode.
 ## About BOM
 Almost of parts in BOM can buy at [AliExpress](https://aliexpress.com) .  
 From revision named ‘F2.2’ board,That able to use generally sold in Aliexpress 0.91 inch OLED SSD1306 128x32 module.  
-(Please be careful to choose module not mounted on PCB board like this... ![SSD1306 OLED 0.91in.](https://www.wandisplay.com/upfile/product/Small-OLED-0.91-Inch-128x32-OLED-Screen-Display(KWH0091UX01).jpg))
+(Please be careful to choose module not mounted on PCB board like this... ![SSD1306 OLED 0.91in.](https://github.com/jenoki/LrE-6/blob/master/083C216F-8AEE-4C17-A865-6CBBD752FCDF.jpeg)
 ### Until F2.2 boards.
 But LCD character module ‘AQM0802A-FLW-GBW’ (Zettler china’s product)is hard to obtain outside of Japan.  
 Japan most famous electronic pats retailer “秋月電子” [AkizukiDenshi](http://akizukidenshi.com/catalog/g/gP-09422/) sells in Japan,  
