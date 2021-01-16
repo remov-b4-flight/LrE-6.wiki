@@ -56,11 +56,11 @@ From revision named ‘F2.2’ board,That able to use generally sold in Aliexpre
 ![SSD1306 OLED 0.91in.](https://github.com/jenoki/LrE-6/blob/master/OLED_SSD1306_0.91in.jpg)
 ### Until F2.2 boards.
 But LCD character module ‘AQM0802A-FLW-GBW’ (Zettler china’s product)is hard to obtain outside of Japan.  
-Japan most famous electronic pats retailer “秋月電子” [AkizukiDenshi](http://akizukidenshi.com/catalog/g/gP-09422/) sells in Japan,  
+Japan most famous electronic parts retailer “秋月電子” [AkizukiDenshi](http://akizukidenshi.com/catalog/g/gP-09422/) sells in Japan,  
 But Not found compatible item in foreign online shops.  
 If you cannot obtain the parts,Leave it as ‘unmourned’.  
-There’s no problem with works as MIDI controller/keyboard.
-On board, There's "ESP-WROOM-02D" footprint, but nothing controlled from firmware.
+There’s no problem with works as MIDI controller/keyboard.  
+There's "ESP-WROOM-02D" footprint on board, but nothing controlled from firmware.
 ## Licence
 There's several Licences so many sources comes from.
 ### Given and modified from [CureMIDI](https://github.com/keshikan/CureMIDI)
