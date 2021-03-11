@@ -25,6 +25,11 @@ You can order PCB/Acril panel on manufacturing service(such as elecrow/seeed fus
 Using this gerber files and schematics
 And solder other electric components. 
 Bills of Materials is placed on same folder with Gerber.
+#### from F4.0 board
+from F4.0 board, that uses 4 layer pcb design. 
+many of pcb manufacturers still expensive for 4 layer design,but
+[JLCPCB](https://jlcpcb.com/) services 4 layer manufacturing with few extra fee.
+
 ### 2. Microcontroller firmware.
 Firmware works on STM32 micro-controller, Watching whether buttons/dials are pushed and moved, Sending MIDI events to PC/Mac via USB...
 
