@@ -2,7 +2,7 @@ Welcome to the LrE-6 wiki!
 
 ## What’s this?
 LrE-6 is USB MIDI controller associated with Adobe Lightroom & [MIDI2LR](https://github.com/rsjaffe/MIDI2LR) .  
-![LrE-6 photo](https://github.com/jenoki/LrE-6/blob/master/LrE-6_photo.png)  
+![LrE-6 photo](https://github.com/remov-b4-flight/LrE-6/blob/master/LrE-6_photo.png)  
 ## How this work?
 LrE-6 act as MIDI controller in Lightroom system. 
 LrE-6 has 10 buttons and 6 rotator dial, Once LrE-6 connects to PC/Mac, Then push button / rotate dial,  
@@ -59,7 +59,7 @@ If MIDI symbol value is 0 or not defined, built as HID mode.
 Almost of parts in BOM can buy at [AliExpress](https://aliexpress.com) .  
 From revision named ‘F2.2’ board,That able to use generally sold in Aliexpress 0.91 inch OLED SSD1306 128x32 module.  
 (Please be careful, Do not buy module not mounted on PCB board, Please choose like this...  
-![SSD1306 OLED 0.91in.](https://github.com/jenoki/LrE-6/blob/master/OLED_SSD1306_0.91in.jpg)
+![SSD1306 OLED 0.91in.](https://github.com/remov-b4-flight/LrE-6/blob/master/OLED_SSD1306_0.91in.jpg)
 ### Until F2.2 boards.
 But LCD character module ‘AQM0802A-FLW-GBW’ (Zettler china’s product)is hard to obtain outside of Japan.  
 Japan most famous electronic parts retailer “秋月電子” [AkizukiDenshi](http://akizukidenshi.com/catalog/g/gP-09422/) sells in Japan,  
